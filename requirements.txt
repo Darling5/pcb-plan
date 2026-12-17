@@ -1,0 +1,9 @@
+# Runtime dependencies for the Plan 1 baseline (macOS / Linux / Docker).
+# Deliberately excludes PyTorch: the pin keypoint model is not implemented yet.
+numpy>=1.26,<3
+opencv-python>=4.8
+scipy>=1.11,<2
+Pillow>=10
+rapidocr==3.9.2
+onnxruntime>=1.17
+PyYAML>=6

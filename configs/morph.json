@@ -1,0 +1,61 @@
+{
+  "schema": "plan1-config-v1",
+  "detector": {
+    "type": "morph",
+    "settings": {
+      "ink_threshold": 60.0,
+      "text_pad": -4,
+      "min_wire_length": 60,
+      "max_wire_thickness": 8,
+      "blob_min_area": 8,
+      "cluster_max_gap": 8.0,
+      "glyph_filter": true,
+      "body_extent_ratio": 0.75,
+      "anchor_max_gap": 45.0,
+      "anchor_min_offset": 6.0,
+      "rectangle_max_gap": 120.0,
+      "rect_min_side": 40.0,
+      "value_max_gap": 60.0,
+      "value_column_weight": 1.0,
+      "numeric_passive_values": true,
+      "ic_pins": true,
+      "power_symbols": true,
+      "net_ports": true,
+      "ground_geometry": true,
+      "resistor_geometry": true,
+      "switch_geometry": true,
+      "exclude_ic_pin_text": true,
+      "adaptive_footprint": true
+    }
+  },
+  "ocr": {
+    "backend": "rapidocr",
+    "min_score": 0.45,
+    "tile_designators": true,
+    "models": {
+      "det": "PP-OCRv6_det_small.onnx",
+      "rec": "PP-OCRv6_rec_small.onnx",
+      "cls": "ch_ppocr_mobile_v2.0_cls_mobile.onnx"
+    }
+  },
+  "wires": {
+    "strategy": "strokes",
+    "ink_threshold": 60.0,
+    "text_pad": -4,
+    "remove_text": false,
+    "min_wire_length": 45,
+    "max_wire_thickness": 5,
+    "pin_perp_tol": 3.0,
+    "min_segment_length": 32.0,
+    "clear_component_boxes": true,
+    "box_pad": 12.0,
+    "diagonals": true,
+    "dot_quadrant_min": 8
+  },
+  "topology": {
+    "y_mode": "continuous",
+    "box_y_mode": "continuous",
+    "snap": 15.0,
+    "edge_policy": "input"
+  }
+}
